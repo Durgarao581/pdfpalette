@@ -1,0 +1,1 @@
+async function e(e,t){let n=4e6;for(let r=0;r<e.size;r+=n)if(new TextDecoder(`latin1`).decode(await e.slice(r,r+n+t.length).arrayBuffer()).includes(t))return!0;return!1}var t=t=>e(t,`/ByteRange`),n=t=>e(t,`/Encrypt`);export{n,t};
