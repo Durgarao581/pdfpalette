@@ -1,0 +1,1 @@
+var e=(e,t,n)=>Uint8Array.from(atob(e.toDataURL(t,n).split(`,`)[1]??``),e=>e.charCodeAt(0));export{e as t};
