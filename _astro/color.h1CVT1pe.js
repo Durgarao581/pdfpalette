@@ -1,0 +1,1 @@
+var e=`#14121f`,t=e=>[1,3,5].map(t=>parseInt(e.slice(t,t+2),16)),n=e=>{let[n,r,i]=t(e).map(e=>{let t=e/255;return t<=.04045?t/12.92:((t+.055)/1.055)**2.4});return .2126*n+.7152*r+.0722*i},r=(e,t)=>{let[r,i]=[n(e),n(t)].sort((e,t)=>t-e);return(r+.05)/(i+.05)},i=t=>{let n=r(t,`#ffffff`)>=r(t,e)?`#ffffff`:e;return r(t,n)>=4.5?n:`#000000`};export{i as n,r as t};
